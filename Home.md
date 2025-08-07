@@ -5,11 +5,7 @@ Welcome to the Age-de-la-terre wiki!
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Une relecture de l’âge de la Terre – Théorie de Harly Isaac Etienne
   
-    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 2em auto; padding: 0 1em; }
-    h1, h2 { color: #003366; }
-    blockquote { margin: 1em 0 1em 1em; color: #555; font-style: italic; }
-    hr { margin: 2em 0; }
-    footer { margin-top: 3em; font-size: 0.9em; color: #666; border-top: 1px solid #ccc; padding-top: 1em; }
+  0.9em; color: #666; border-top: 1px solid #ccc; padding-top: 1em; }
   </style>
 </head>
 <body>
